@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>储蓄目标 - AutoSaveCraft</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="safe-top">
+      <div class="dynamic-island"></div>
+    </div>
+
+    <header class="nav-header">
+      <h1 class="nav-title">储蓄目标</h1>
+    </header>
+
+    <main class="scroll-content">
+      <section class="card">
+        <div class="goal-header">
+          <div class="goal-title-wrap">
+            <div class="goal-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="goal-title">应急基金</div>
+              <div class="goal-date">目标日期：2027年12月31日</div>
+            </div>
+          </div>
+          <button class="btn-deposit" type="button">存入</button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 60%;"></div>
+        </div>
+        <div class="goal-amounts">
+          <span>已存 ¥18,000.00 / 目标 ¥30,000.00</span>
+          <span>60%</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="goal-header">
+          <div class="goal-title-wrap">
+            <div class="goal-icon" style="background-color: rgba(48, 209, 88, 0.14); color: #30D158;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <div>
+              <div class="goal-title">新 iPhone</div>
+              <div class="goal-date">目标日期：2027年9月15日</div>
+            </div>
+          </div>
+          <button class="btn-deposit" type="button">存入</button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 45%; background-color: #30D158;"></div>
+        </div>
+        <div class="goal-amounts">
+          <span>已存 ¥4,050.00 / 目标 ¥9,000.00</span>
+          <span>45%</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="goal-header">
+          <div class="goal-title-wrap">
+            <div class="goal-icon" style="background-color: rgba(255, 159, 10, 0.14); color: #FF9F0A;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 2L11 13"></path>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <div class="goal-title">旅行</div>
+              <div class="goal-date">目标日期：2027年5月1日</div>
+            </div>
+          </div>
+          <button class="btn-deposit" type="button">存入</button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 75%; background-color: #FF9F0A;"></div>
+        </div>
+        <div class="goal-amounts">
+          <span>已存 ¥7,500.00 / 目标 ¥10,000.00</span>
+          <span>75%</span>
+        </div>
+      </section>
+    </main>
+
+    <button class="fab-button" type="button">
+      <span>+</span>
+      <span>新建目标</span>
+    </button>
+
+    <nav class="tab-bar">
+      <a href="dashboard.html" class="tab-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="20" x2="18" y2="10"></line>
+          <line x1="12" y1="20" x2="12" y2="4"></line>
+          <line x1="6" y1="20" x2="6" y2="14"></line>
+        </svg>
+        <span>首页</span>
+      </a>
+      <a href="savings.html" class="tab-item active">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="6"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+        </svg>
+        <span>储蓄</span>
+      </a>
+      <a href="guide.html" class="tab-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>指南</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

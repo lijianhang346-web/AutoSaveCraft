@@ -1,0 +1,44 @@
+name: AutoSaveCraft
+options:
+  bundleIdPrefix: com.autosavecraft
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  AutoSaveCraft:
+    type: application
+    platform: iOS
+    sources:
+      - path: AutoSaveCraft
+        excludes:
+          - "Tests/**"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "com.autosavecraft.app"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "AutoSaveCraft"
+        INFOPLIST_KEY_CFBundleDevelopmentRegion: "zh-Hans"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_IDENTITY: ""
+    scheme:
+      testTargets:
+        - AutoSaveCraftTests
+  AutoSaveCraftTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - AutoSaveCraft/Tests
+    dependencies:
+      - target: AutoSaveCraft
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "com.autosavecraft.app.tests"
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: "NO"

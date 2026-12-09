@@ -1,0 +1,41 @@
+name: Build Unsigned iOS IPA
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Run Unit Tests
+        run: |
+          xcodebuild test \
+            -project AutoSaveCraft.xcodeproj \
+            -scheme AutoSaveCraft \
+            -destination 'platform=iOS Simulator,name=iPhone 16,OS=18.5' \
+            CODE_SIGNING_ALLOWED=NO
+      - name: Build Archive (Unsigned)
+        run: |
+          xcodebuild archive \
+            -project AutoSaveCraft.xcodeproj \
+            -scheme AutoSaveCraft \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/AutoSaveCraft.xcarchive \
+            CODE_SIGNING_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO
+      - name: Package Payload into IPA
+        run: |
+          mkdir -p build/Payload
+          ditto build/AutoSaveCraft.xcarchive/Products/Applications/AutoSaveCraft.app build/Payload/AutoSaveCraft.app
+          cd build && zip -r AutoSaveCraft.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AutoSaveCraft-Unsigned-IPA
+          path: build/AutoSaveCraft.ipa
+          retention-days: 30

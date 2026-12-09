@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>首页 - AutoSaveCraft</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="safe-top">
+      <div class="dynamic-island"></div>
+    </div>
+
+    <header class="nav-header">
+      <h1 class="nav-title">首页</h1>
+      <a href="index.html" class="nav-action" aria-label="手动记账">+</a>
+    </header>
+
+    <main class="scroll-content">
+      <section class="card">
+        <div class="balance-label">总余额</div>
+        <div class="balance-value">¥24,860.50</div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-label">本月收入</span>
+            <span class="stat-value stat-income">¥12,500.00</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">本月支出</span>
+            <span class="stat-value stat-expense">¥3,420.50</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">累计储蓄</span>
+            <span class="stat-value stat-savings">¥2,100.00</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 待确认横幅（默认隐藏，取消注释即可预览）
+      <div class="pending-banner">
+        <span>有 2 笔待确认交易，点击处理</span>
+        <span>→</span>
+      </div>
+      -->
+
+      <h2 class="section-title">最近交易</h2>
+      <div class="tx-list">
+        <div class="tx-row">
+          <div class="tx-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </div>
+          <div class="tx-info">
+            <div class="tx-merchant">星巴克</div>
+            <div class="tx-meta">餐饮 · 12月9日 08:30</div>
+          </div>
+          <div class="tx-amount expense">-¥38.00</div>
+        </div>
+
+        <div class="tx-row">
+          <div class="tx-icon" style="color: #30D158;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+          </div>
+          <div class="tx-info">
+            <div class="tx-merchant">招商银行</div>
+            <div class="tx-meta">银行 · 12月8日 18:00</div>
+          </div>
+          <div class="tx-amount income">+¥12,500.00</div>
+        </div>
+
+        <div class="tx-row">
+          <div class="tx-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <div class="tx-info">
+            <div class="tx-merchant">滴滴出行</div>
+            <div class="tx-meta">交通 · 12月8日 09:15</div>
+          </div>
+          <div class="tx-amount expense">-¥26.50</div>
+        </div>
+
+        <div class="tx-row">
+          <div class="tx-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+          </div>
+          <div class="tx-info">
+            <div class="tx-merchant">京东超市</div>
+            <div class="tx-meta">购物 · 12月7日 20:42</div>
+          </div>
+          <div class="tx-amount expense">-¥189.00</div>
+        </div>
+
+        <div class="tx-row">
+          <div class="tx-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <div class="tx-info">
+            <div class="tx-merchant">国家电网</div>
+            <div class="tx-meta">日常 · 12月6日 14:10</div>
+          </div>
+          <div class="tx-amount expense">-¥152.00</div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="tab-bar">
+      <a href="dashboard.html" class="tab-item active">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="20" x2="18" y2="10"></line>
+          <line x1="12" y1="20" x2="12" y2="4"></line>
+          <line x1="6" y1="20" x2="6" y2="14"></line>
+        </svg>
+        <span>首页</span>
+      </a>
+      <a href="savings.html" class="tab-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="6"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+        </svg>
+        <span>储蓄</span>
+      </a>
+      <a href="guide.html" class="tab-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>指南</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>
