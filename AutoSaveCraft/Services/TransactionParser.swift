@@ -164,15 +164,15 @@ struct TransactionParser {
     }
 
     private func isNearNoiseKeyword(in text: NSString, amountRange: NSRange) -> Bool {
-        let lookbackLength = min(amountRange.location, 12)
+        let lookbackLength = min(amountRange.location, 10)
         let prefixRange = NSRange(location: amountRange.location - lookbackLength, length: lookbackLength)
         let prefix = text.substring(with: prefixRange)
 
-        // 只检查最后一个分隔符之后的局部上下文，避免被前一句的“尾号”等词误伤
-        let separators = CharacterSet(charactersIn: "，。,.;；\n")
+        // 只检查紧邻当前数字之前的非数字、非分隔符片段，避免被前一个数字的“尾号”误伤
+        let boundaries = CharacterSet.decimalDigits.union(CharacterSet(charactersIn: "，。,.;；\n"))
         let localSegment: String
-        if let lastSep = prefix.rangeOfCharacter(from: separators, options: .backwards) {
-            localSegment = String(prefix[lastSep.upperBound...])
+        if let lastBoundary = prefix.rangeOfCharacter(from: boundaries, options: .backwards) {
+            localSegment = String(prefix[lastBoundary.upperBound...])
         } else {
             localSegment = prefix
         }
